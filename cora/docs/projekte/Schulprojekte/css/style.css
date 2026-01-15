@@ -1,0 +1,19 @@
+@charset "utf-8";
+
+#ausgabe_html {
+	min-height: 50px;
+	background-color: blue ;
+	border-radius: 10px;
+	border: thin solid gray;
+	padding: 10px;
+
+}
+
+.box{
+	min-height: 50px;
+	background-color: blue ;
+	border-radius: 10px;
+	border: thin solid gray;
+	padding: 10px;
+
+}

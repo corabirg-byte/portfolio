@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zahlenraten</title>
+</head>
+<body>
+    <h1>Zahlenraten-Spiel</h1>
+    <p>Der Computer hat eine Zahl zwischen 0 und 100 gewählt. Kannst du sie erraten? Du hast 3 Versuche!</p>
+    <input type="number" id="eingabe" placeholder="Deine Zahl eingeben" min="0" max="100">
+    <button onclick="rateZahl()">Raten</button>
+    <p id="ausgabe"></p>
+</body>
+<script src="spiel.js"></script>
+</html>

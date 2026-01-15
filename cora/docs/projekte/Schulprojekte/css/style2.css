@@ -1,0 +1,23 @@
+body{
+	background-image: url(hintergrund.webp);
+	 font-family: "UnifrakturCook", serif;
+
+}
+
+h1{
+	justify-content: center;
+	display: flex;
+	color: white;
+}
+
+
+.knopf{
+	justify-content: center;
+	display: flex;
+}
+.inhalt{
+	justify-content: center;
+	display: flex;
+	margin-top: 150px;
+}
+

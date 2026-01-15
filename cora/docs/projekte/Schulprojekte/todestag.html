@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Errate deine Tage bis zu deinem Todestag</title>
+	<link rel="stylesheet" type="text/css" href="css/style2.css" />
+	<style>
+@import url('https://fonts.googleapis.com/css2?family=UnifrakturCook:wght@700&display=swap');
+</style>
+	<script type="text/javascript" src="javascript/todestag.js"></script>
+</head>
+<body>
+
+</video>
+	<div data-role="header">
+
+		<h1>Errate deine Tage bis zu deinem Todestag</h1>
+	</div>
+
+	<div class="inhalt">
+	<!------------------- Eingabe Name -------------------------->
+	<div data-role="content">
+		<label for="textinput" style="color:white;">Wie viel Tage denkst du hast du noch?:</label>
+		<br/>
+		<br/>
+		<div class="input" style=" justify-content: center; display: flex;">
+		<input type="text" id="eingabe_todestag"  /> <br/>
+
+</div>
+	<!-------------------  Los -------------------------->
+		<br/>
+		<div class="knopf">
+		<button onclick="todestag()" style="width: 150px;
+	height: 50px; background-color: black; color: red; font-family: UnifrakturCook, serif; font-size: 20pt;">Los!</button> 
+	</div>
+		<br/>
+
+		
+
+	<!------------------- Ausgabe -------------------------->
+	<br/>
+	<label for="text" style="color:white; display: flex; justify-content:center;">Ausgabe:</label>
+	<br/>
+	<div class="input" style=" justify-content: center; display: flex;"><input type="text" id="ausgabe_todestag" readonly/></div>
+
+<p style="color:white; display: flex; justify-content:center;">Deine Tage:</p>
+	<div id="ausgabe_htmltodestag" style="color:white; justify-content: center; display: flex;"> </div>
+
+	<!------------------- Zurücksetzen -------------------------->	
+		<div class="input" style="color:white; display: flex; justify-content:center;"> <button onclick="zuruck()">Zurücksetzen!</button>
+	</div>
+
+	</div>
+	
+</body>
+</html>

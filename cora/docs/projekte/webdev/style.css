@@ -1,0 +1,522 @@
+
+
+html{
+scroll-behavior: smooth;
+}
+
+
+
+  body{
+  background-color: black; 
+
+}
+
+ /*                                       !!!!!!!!! INDEX !!!!!!!!!                        */
+#myVideo {
+  top: 3pt;
+  left: 80pt;
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  min-width: 100%;
+  min-height: 100%;
+  z-index: -1;
+}
+
+ /*                                !!!!!!!!! NAVIGATION AUF ALLEN SEITEN !!!!!!!!!                        */
+
+
+ nav{
+  position: fixed;
+  top: 0;
+
+
+ }
+
+
+
+
+
+ul {
+  margin-left: 50pt;
+  margin-top: 25pt;
+  list-style-type: none;
+  padding: 0;
+  overflow: hidden;
+  display: flex;
+  justify-content: flex-start;
+ 
+}
+
+
+
+ul li a {
+ 
+  transition: all 0.3s ease-in;
+  letter-spacing: -1.5;
+  font-weight: 300;
+  opacity: 0.5;
+  font-size: 10pt;
+  text-transform: uppercase;
+  font-family: lexend;
+  display: block;
+  color: white;
+  display: flex;
+  text-align: flex-start;
+  padding-right:56px;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+ul li a:hover {
+ 
+  opacity: 1.0 ;
+  color: #fec195;
+  transition: all 0.3s ease-in;
+
+}
+
+main{
+  margin-top: 50pt;
+  margin-left: 50pt;
+  height: 600px;
+  width: 50%;
+  display: flex;
+  align-items: flex-start;
+  
+  flex-direction: column;
+  justify-content: center;
+
+
+}
+
+
+
+
+
+p{
+  font-size: 20pt;t
+  letter-spacing: -1.5;
+  font-family: lexend;
+  color: white;
+  text-transform: uppercase;
+
+}
+
+
+
+.startseitebutton button{
+    padding: 3pt;
+    font-family: 'Lexend';
+    background-color: black;
+}
+
+
+button a{
+  text-decoration: none;
+  color: white;
+}
+button {
+  text-transform: uppercase;
+  letter-spacing: -1.5;
+  font-family: 'Lexend';
+  position: relative;
+  padding: 12px 35px;
+  background: hsl(0, 0%, 100%, 0.0);
+  font-size: 10pt;
+  font-weight: 300;
+  color: white;
+  border: 0.5px solid white;
+  border-radius: 8px;
+  transition: all 0.6s ease-in-out;
+  cursor: pointer;
+}
+
+.star-1 {
+  position: absolute;
+  top: 20%;
+  left: 20%;
+  width: 25px;
+  height: auto;
+  filter: drop-shadow(0 0 0 #fffdef);
+  z-index: -5;
+  transition: all 1s cubic-bezier(0.05, 0.83, 0.43, 0.96);
+}
+
+.star-2 {
+  position: absolute;
+  top: 45%;
+  left: 45%;
+  width: 15px;
+  height: auto;
+  filter: drop-shadow(0 0 0 #fffdef);
+  z-index: -5;
+  transition: all 1s cubic-bezier(0, 0.4, 0, 1.01);
+}
+
+.star-3 {
+  position: absolute;
+  top: 40%;
+  left: 40%;
+  width: 5px;
+  height: auto;
+  filter: drop-shadow(0 0 0 #fffdef);
+  z-index: -5;
+  transition: all 1s cubic-bezier(0, 0.4, 0, 1.01);
+}
+
+.star-4 {
+  position: absolute;
+  top: 20%;
+  left: 40%;
+  width: 8px;
+  height: auto;
+  filter: drop-shadow(0 0 0 #fffdef);
+  z-index: -5;
+  transition: all 0.8s cubic-bezier(0, 0.4, 0, 1.01);
+}
+
+.star-5 {
+  position: absolute;
+  top: 25%;
+  left: 45%;
+  width: 15px;
+  height: auto;
+  filter: drop-shadow(0 0 0 #fffdef);
+  z-index: -5;
+  transition: all 0.6s cubic-bezier(0, 0.4, 0, 1.01);
+}
+
+.star-6 {
+  position: absolute;
+  top: 5%;
+  left: 50%;
+  width: 5px;
+  height: auto;
+  filter: drop-shadow(0 0 0 #fffdef);
+  z-index: -5;
+  transition: all 0.8s ease;
+}
+
+button:hover {
+  background: transparent;
+  color: #fec195;
+  box-shadow: 0 0 25px #fec1958c;
+}
+
+button:hover .star-1 {
+  position: absolute;
+  top: -80%;
+  left: -30%;
+  width: 25px;
+  height: auto;
+  filter: drop-shadow(0 0 10px #fffdef);
+  z-index: 2;
+}
+
+button:hover .star-2 {
+  position: absolute;
+  top: -25%;
+  left: 10%;
+  width: 15px;
+  height: auto;
+  filter: drop-shadow(0 0 10px #fffdef);
+  z-index: 2;
+}
+
+button:hover .star-3 {
+  position: absolute;
+  top: 55%;
+  left: 25%;
+  width: 5px;
+  height: auto;
+  filter: drop-shadow(0 0 10px #fffdef);
+  z-index: 2;
+}
+
+button:hover .star-4 {
+  position: absolute;
+  top: 30%;
+  left: 80%;
+  width: 8px;
+  height: auto;
+  filter: drop-shadow(0 0 10px #fffdef);
+  z-index: 2;
+}
+
+button:hover .star-5 {
+  position: absolute;
+  top: 25%;
+  left: 115%;
+  width: 15px;
+  height: auto;
+  filter: drop-shadow(0 0 10px #fffdef);
+  z-index: 2;
+}
+
+button:hover .star-6 {
+  position: absolute;
+  top: 5%;
+  left: 60%;
+  width: 5px;
+  height: auto;
+  filter: drop-shadow(0 0 10px #fffdef);
+  z-index: 2;
+}
+
+.fil0 {
+  fill: #fffdef;
+}
+
+
+
+/*                            !!!!!!!!!!!!!!!!!!!!!!!!!!!!!! PLANETEN     !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!                       */
+
+
+.mainp{
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  margin-top: 90px;
+  margin-left: 0px;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+}
+ /*                                             !!!!!!!!! PLANETEN NAVIGATION !!!!!!!!!                                       */
+
+
+.planetenscroll{
+
+  height: 800px;
+  overflow: scroll;
+}
+
+
+
+ol li {
+  list-style-type: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-bottom: 10px;
+  position: relative; 
+}
+
+
+ol{
+  position: fixed;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  color: white;
+  font-family: lexend;
+  font-weight: 300;
+  font-size: 10pt;
+  text-transform: uppercase;
+  padding-top: 10px;
+  height: 800px;
+  overflow: scroll;
+}
+
+
+.planeten{
+  opacity: 0.7;
+  width: 80px;
+  transition: transform 0.3s ease;
+  border-radius: 100px;
+  top: 0;
+  left: 0;
+  z-index: 1;
+}
+
+
+.planet-wrapper {
+
+  position: relative;
+  overflow: visible; /* erlaubt dem Bild zu „überlaufen“ */
+}
+
+
+.planeten:hover{
+  opacity: 1.0;
+  transform: scale(1.2);
+  position: relative;
+  border-radius: 100px;
+  z-index: 0;
+}
+
+
+
+.oleffekt span{
+  opacity: 0;
+  margin-top: 10px;
+  transition: all 0.3s ease-in;
+}
+
+.oleffekt:hover span{
+  opacity: 1.0;
+  
+  transition: all 0.3s ease-in;
+}
+
+
+
+/*                                             !!!!!!!!! 1 ABSCHNITT !!!!!!!!!                                       */
+
+
+#sonne{
+
+  height: 1000px;
+}
+
+.sonnensystem-content{
+display: flex;
+flex-direction: column;
+align-items: center;
+ width: 100%;
+ height: 800px;
+}
+
+
+h1{
+  text-transform: uppercase;
+  margin: 0;
+  color: white;
+  font-family: lexend;
+  font-weight: 500;
+  font-size: 47pt;
+}
+
+
+h2{
+  text-transform: uppercase;
+  color: white;
+  font-family: lexend;
+  font-weight: 100;
+  margin: 0;
+}
+
+
+.sonnensystem-p{
+  white-space: break-spaces;
+  font-weight: 300;
+  text-transform: none;
+  font-family: lexend;
+  color: white;
+  font-size: 10pt;
+  width: 35%;
+  text-align: justify;
+  line-height: 20px;
+ 
+}
+
+
+
+.abschnitt .bild {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* wichtig! */
+  z-index: -1; /* Bild hinter dem Text */
+}
+
+
+
+.scroll-arrow-up {
+  position: fixed;
+  top: 90px;
+  left: 95px;
+  font-size: 24px;
+  color: white;
+  opacity: 0.7;
+  animation: bounce 1.3s infinite;
+}
+
+@keyframes bounce {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(5px); }
+  100% { transform: translateY(0); }
+}
+
+
+
+
+
+/*                                             !!!!!!!!! 2 ABSCHNITT !!!!!!!!!                                       */
+
+
+
+.scroll-arrow-down {
+  position: fixed;
+  bottom: 30px;
+  left: 95px;
+  font-size: 24px;
+  color: white;
+  opacity: 0.7;
+  animation: bounce 1.3s infinite;
+}
+
+@keyframes bounce {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(5px); }
+  100% { transform: translateY(0); }
+}
+
+
+
+
+
+#merkur{
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-end;
+  align-items: center;
+  width: 100%;
+}
+
+
+.merkur-content{
+margin-left: 15%;
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+width: 100%;
+height: 800px;
+}
+
+
+.merkur-p{
+  white-space: break-spaces;
+  font-weight: 300;
+  text-transform: none;
+  font-family: lexend;
+  color: white;
+  font-size: 10pt;
+  text-align: justify;
+  line-height: 20px;
+}
+
+
+
+
+.abschnitt .bildmerkur {
+  position: absolute;
+  width: 40%;
+  object-fit: cover; /* wichtig! */
+  z-index: -1; /* Bild hinter dem Text */
+  right: 50px;
+
+}
+
+.kategorie{
+  font-weight: bold;
+  text-transform: uppercase;
+
+
+
+
+
+}

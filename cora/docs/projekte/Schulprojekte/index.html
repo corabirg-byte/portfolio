@@ -1,0 +1,719 @@
+<!DOCTYPE html> 
+<html>
+<head>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="manifest" href="manifest.json">
+
+<title>jQuery Mobile-Webanwendung</title>
+<link href="jquery-mobile/jquery.mobile-1.0.min.css" rel="stylesheet" type="text/css"/>
+<script src="jquery-mobile/jquery-1.6.4.min.js" type="text/javascript"></script>
+<script src="jquery-mobile/jquery.mobile-1.0.min.js" type="text/javascript"></script>
+<script type="text/javascript" src="javascript/mein_erstes_JavaScript.js"></script>
+<script type="text/javascript" src="javascript/waehrung.js"></script>
+<script type="text/javascript" src="javascript/temp.js"></script>
+<script type="text/javascript" src="javascript/pin.js"></script>
+<script type="text/javascript" src="javascript/groesstezahl.js"></script>
+<script type="text/javascript" src="javascript/handytarife.js"></script>
+<script type="text/javascript" src="javascript/bmi.js"></script>
+<script type="text/javascript" src="javascript/noten.js"></script>
+<script type="text/javascript" src="javascript/rechner.js"></script>
+<script type="text/javascript" src="javascript/quader.js"></script>
+<script type="text/javascript" src="javascript/zahlenreihe.js"></script>
+<script type="text/javascript" src="javascript/zahlensumme.js"></script>
+<script type="text/javascript" src="javascript/allesrchner.js"></script>
+<link rel="stylesheet" type="text/css" href="css/style.css">
+
+
+
+</head> 
+<body> 
+
+<div data-role="page" id="page">
+	<div data-role="header">
+		<h1>Seite eins</h1>
+	</div>
+	<div data-role="content">	
+	
+		<ul data-role="listview">
+			<li><a href="#page1">mein erstes Program</a></li>
+            <li><a href="#page2">Variablen</a></li>
+            <li><a href="#page3">mein zwetes Programm/Währungsrechner</a></li>
+            <li><a href="#page4">Verzweigng (if-else)</a></li>
+            <li><a href="#page10">Verzweigung (switch-case)</a></li>
+             <li><a href="#page100">Schleifen (do while)</a></li>
+        
+		</ul>
+		
+	</div>
+	<div data-role="footer">
+		<h4>GDS 2</h4>
+	</div>
+</div>
+
+
+<!--------------------------------------------------------------------------------------------------- SEITE 1 ----------------------------------->
+<div data-role="page" id="page1" data-add-back-btn="true">
+	<div data-role="header">
+
+		<h1>mein erstes Programm</h1>
+	</div>
+	<!------------------- Eingabe Name -------------------------->
+	<div data-role="content">
+		<label for="textinput">Bitte Namen eingeben:</label>
+		<input type="text" id="eingabe" />
+
+
+	<!-------------------  Los -------------------------->
+		
+		<button onclick="hallo()">Los!</button>
+	
+
+
+	<!------------------- Ausgabe -------------------------->
+	<label for="text">Ausgabe:</label>
+	<input type="text" id="ausgabe" readonly/>
+
+
+	<!------------------- Ausgabe HTML -------------------------->
+	<p>Ausgabe HTML:</p>
+	<div id="ausgabe_html"> </div>
+
+	<!------------------- Zurücksetzen -------------------------->	
+		<button onclick="loeschen()">Zurücksetzen!</button>
+	</div>
+
+	</div>
+	<div data-role="footer">
+		<h4>GDS 2</h4>
+	</div>
+
+	
+
+</div>
+
+
+<!---------------------------------------------------------------------------------------------- Variablen ----------------------------------->
+<div data-role="page" id="page2" data-add-back-btn="true">
+	<div data-role="header">
+	
+		<h1>Variablen</h1>
+	</div>
+</div>
+		
+<!------------------- Eingabe a -------------------------->
+	<label for="textinput">Bitte Wert eingeben:</label>
+	<input type="text" id="eingabe_var1" />
+
+
+<!------------------- Eingabe b -------------------------->
+	<label for="textinput">Bitte Wert eingeben:</label>
+	<input type="text" id="eingabe_var2" />
+
+<!------------------- Button --------------------->
+
+
+		<button onclick="variablen_rechnen()">Los!</button>
+	
+
+<!------------------- Ausgabe -------------------------->
+	<label for="text">Ausgabe:</label>
+	<input type="text" id="ausgabe_var" readonly/>
+
+
+<!------------------- Zurücksetzen -------------------------->	
+		<button onclick="loeschen()">Zurücksetzen!</button>
+
+	<div data-role="footer">
+		<h4>GDS 2</h4>
+	</div>
+</div>
+</div>
+
+
+
+
+	<!---------------------------------------------------------------------------------------------- Währungsrechner ----------------------------------->
+	<div data-role="page" id="page3" data-add-back-btn="true">
+	<div data-role="header">
+
+		<h1>Währungsrechner</h1>
+	</div>
+	
+	<!------------------- Eingabe Name -------------------------->
+	<label for="textinput">Bitte geben Sie den Betrag in Euro ein:</label>
+	<input type="text" id="eingabe_euro" />
+
+
+	<!-------------------  Los -------------------------->
+	
+		<button onclick="rechnen()">In Dollar umrechnen</button>
+
+
+	<!------------------- Ausgabe -------------------------->
+	<label for="text">Ausgabe:</label>
+	<input type="text" id="ausgabe_dollar" readonly/>
+	
+	</div>
+	<div data-role="footer">
+		<h4>GDS 2</h4>
+	</div>
+
+
+
+<!-------------------------------------------------------------------------------------------------------- Verzweigung ----------------------------------->
+
+	<div data-role="page" id="page4" data-add-back-btn="true">
+	<div data-role="header">
+		<h1>Verzweigung</h1>
+	</div>
+	<div data-role="content">	
+	
+		<ul data-role="listview">
+			<li><a href="#page5">Temperatur</a></li>
+            <li><a href="#page6">PIN-Eingab</a></li>
+            <li><a href="#page7">Größze Zahl</a></li>
+            <li><a href="#page8">Handy-Tarife</a></li>
+            <li><a href="#page9">BMI-rechner</a></li>
+
+        
+		</ul>
+		
+	</div>
+	<div data-role="footer">
+		<h4>GDS 2</h4>
+	</div>
+</div>
+
+
+
+<!-----------------------------------------------------------------------------------------Temperatur ----------------------------------->
+
+	<div data-role="page" id="page5" data-add-back-btn="true">
+	<div data-role="header">
+
+		<h1>Temperatur</h1>
+	</div>
+	
+	<!------------------- Eingabe Name -------------------------->
+	<label for="textinput">Bitte Temperatur eingeben:</label>
+	<input type="text" id="eingabe_temp" />
+
+
+	<!-------------------  Los -------------------------->
+	
+		<button onclick="check()">Check!</button>
+
+
+	<!------------------- Ausgabe -------------------------->
+	<label for="text">Ausgabe:</label>
+	<input type="text" id="ausgabe_temp" readonly/>
+	
+	</div>
+	<div data-role="footer">
+		<h4>GDS 2</h4>
+	</div>
+
+
+
+<!--------------------------- ---------------------------------------------------------------------PIN-Eingabe ----------------------------------->
+
+	<div data-role="page" id="page6" data-add-back-btn="true">
+	<div data-role="header">
+
+		<h1>PIN-Eingabe</h1>
+	</div>
+	
+	<!------------------- Eingabe Name -------------------------->
+	<label for="textinput">Geben sie Ihren PIN ein</label>
+	<input type="text" id="eingabe_pin" />
+
+
+	<!-------------------  Los -------------------------->
+	
+		<button onclick="login()">Vergleichen</button>
+
+
+	<!------------------- Ausgabe -------------------------->
+	<label for="text">Ausgabe:</label>
+	<input type="text" id="ausgabe_pin" readonly/>
+	
+	</div>
+	<div data-role="footer">
+		<h4>GDS 2</h4>
+	</div>
+
+
+
+
+
+<!-------------------------------------------------------------------------------------------- Größte Zahl ----------------------------------->
+<div data-role="page" id="page7" data-add-back-btn="true">
+	<div data-role="header">
+
+		<h1>Größte Zahl</h1>
+	</div>
+	
+	<!------------------- Eingabe a -------------------------->
+	<label for="textinput">Bitte Zahl eingeben</label>
+	<input type="text" id="eingabe_a" />
+
+
+	<!------------------- Eingabe b -------------------------->
+	<label for="textinput">Bitte Zahl eingeben</label>
+	<input type="text" id="eingabe_b" />
+
+
+	<!------------------- Eingabe c -------------------------->
+	<label for="textinput">Bitte Zahl eingeben</label>
+	<input type="text" id="eingabe_c" />
+
+
+	<!-------------------  Los -------------------------->
+	
+		<button onclick="vergleichen()">Vergleichen</button>
+
+
+	<!------------------- Ausgabe -------------------------->
+	<label for="text">größte Zahl:</label>
+	<input type="text" id="ausgabe_zahl" readonly/>
+	
+	</div>
+	<div data-role="footer">
+		<h4>GDS 2</h4>
+	</div>
+</div>
+
+
+	<!------------------------------------------------------------------------------------------------------- Handy-Tarife ----------------------------------->
+	<div data-role="page" id="page8" data-add-back-btn="true">
+	<div data-role="header">
+
+		<h1>Handy-Tarife </h1>
+	</div>
+	
+	<!------------------- Eingabe a -------------------------->
+	<label for="textinput">Gesprächsminuten im Monat</label>
+	<input type="text" id="eingabe_min" />
+
+
+	<!------------------- Eingabe b -------------------------->
+	<label for="textinput">Anzahl SMS im Monat</label>
+	<input type="text" id="eingabe_sms" />
+
+
+	<!-------------------  Los -------------------------->
+	
+		<button onclick="vergleichentarife()">Vergleichen</button>
+
+
+
+		<!------------------- Ausgabe HTML -------------------------->
+	<p>Ergebnis:</p>
+	<div id="ausgabe_tarif" style="font-size: 20px; font-weight: bold;"> </div>
+
+	<div id="ausgabe_tarif2"> </div>
+
+
+
+	<!------------------- Ausgabe 
+	<label for="text">Ergebnis:</label>
+	<input type="text" id="ausgabe_tarif" readonly/>
+	
+	</div>
+
+	-------------------------->
+
+
+	<div data-role="footer">
+		<h4>GDS 2</h4>
+	</div>
+</div>
+
+
+
+<!-------------------------------------------------------------------------------------------------------------BMI Rechner ----------------------------------->
+	<div data-role="page" id="page9" data-add-back-btn="true">
+	<div data-role="header">
+
+		<h1>BMI Rechner</h1>
+	</div>
+	
+	<!------------------- Eingabe a -------------------------->
+	<label for="textinput">Dein Gewicht (kg):</label>
+	<input type="text" id="eingabe_kg" />
+
+
+	<!------------------- Eingabe b -------------------------->
+	<label for="textinput">Deine Größe (cm):</label>
+	<input type="text" id="eingabe_cm" />
+
+	<!-------------------  Los -------------------------->
+	
+		<button onclick="bmi()">BMI berechnene</button>
+
+
+	<!------------------- Ausgabe 1 -------------------------->
+	<label for="text">Dein BMI ist:</label>
+	<input type="text" id="ausgabe_bmi" readonly/>
+	
+	
+
+
+	<!------------------- Ausgabe 2 -------------------------->
+	<p>Bedeutung:</p>
+	<div id="ausgabe_bedeutung"> </div>
+
+</div>
+
+
+
+	<!--------------------------------------------------------------------- Verzweifung (switch-case) --------------------------------------------------------------------->
+
+		<div data-role="page" id="page10" data-add-back-btn="true">
+	<div data-role="header">
+		<h1>Verzweigung</h1>
+	</div>
+	<div data-role="content">	
+	
+		<ul data-role="listview">
+			<li><a href="#page11">Noten</a></li>
+            <li><a href="#page12">Rechner</a></li>
+            <li><a href="#page13">Quader</a></li>
+          
+
+        
+		</ul>
+		
+	</div>
+	<div data-role="footer">
+		<h4>GDS 2</h4>
+	</div>
+
+</div>
+
+
+
+
+
+
+	<!--------------------------------------------------------------------- Noten --------------------------------------------------------------------->
+
+<div data-role="page" id="page11" data-add-back-btn="true">
+	<div data-role="header">
+
+		<h1>Noten</h1>
+	</div>
+	
+	<div data-role="content">
+	<!------------------- Eingabe a -------------------------->
+	<label for="textinput">Bitte Note eingeben (1-6):</label>
+	<input type="text" id="eingabe_note" />
+
+
+	<!-------------------  Los -------------------------->
+	
+		<button onclick="note()">Los</button>
+
+
+	<!------------------- Ausgabe -------------------------->
+	<label for="text">Ausgabe:</label>
+	<input type="text" id="ausgabe_note" readonly/>
+	
+	</div>
+
+	
+</div>
+	<div data-role="footer">
+		<h4>GDS 2</h4>
+	</div>
+
+
+</div>
+
+
+	<!--------------------------------------------------------------------- Rechner --------------------------------------------------------------------->
+
+<div data-role="page" id="page12" data-add-back-btn="true">
+	<div data-role="header">
+
+		<h1>Rechner</h1>
+	</div>
+	
+	<div data-role="content">
+	<!------------------- Eingabe a -------------------------->
+	<label for="textinput">Zahl:</label>
+	<input type="text" id="eingabe_zahl1" />
+
+
+
+	<!------------------- Auswahl -------------------------->
+	<label for="selectmenu" class="select"></label>
+	<select name="selectmenu" id="zeichen">
+		<option value="+">+</option>
+		<option value="-">-</option>
+		<option value="/">/</option>
+		<option value="*">*</option>
+</select>
+
+	
+
+	<!------------------- Eingabe b -------------------------->
+	<label for="textinput">Zahl:</label>
+	<input type="text" id="eingabe_zahl2" />
+
+
+	<!-------------------  Los -------------------------->
+	
+		<button onclick="zahlenrechner()">Berechnen</button>
+
+
+	<!------------------- Ausgabe -------------------------->
+	<label for="text">Ausgabe:</label>
+	<input type="text" id="ausgabe_erg" readonly/>
+	
+	</div>
+
+	
+</div>
+	<div data-role="footer">
+		<h4>GDS 2</h4>
+	</div>
+
+
+</div>
+
+
+
+
+
+	<!--------------------------------------------------------------------- Quader --------------------------------------------------------------------->
+
+<div data-role="page" id="page13" data-add-back-btn="true">
+	<div data-role="header">
+
+		<h1>Rechner</h1>
+	</div>
+	
+	<div data-role="content">
+	<!------------------- Eingabe 1 -------------------------->
+	<label for="textinput">Länge (cm)</label>
+	<input type="text" id="laengecm" />
+
+
+	<!------------------- Eingabe 2 -------------------------->
+	<label for="textinput">Breite (cm):</label>
+	<input type="text" id="breitecm" />
+
+
+		<!------------------- Eingabe 3 -------------------------->
+	<label for="textinput">Höhe (cm):</label>
+	<input type="text" id="hoehecm" />
+
+	<!------------------- Auswahl -------------------------->
+	<label for="selectmenu" class="select">Wählen Sie die Berechnungsart:</label>
+	<select name="selectmenu" id="auswahl2">
+		<option value="oberflaeche">Oberfläche</option>
+		<option value="volumen">Volumen</option>
+	</select>
+
+	<!-------------------  Los -------------------------->
+	
+		<button onclick="quaderberechnen()">Berechnen</button>
+
+
+	<!------------------- Ausgabe -------------------------->
+	<label for="text">Ausgabe:</label>
+	<input type="text" id="ausgabe_quader" readonly/>
+	
+	</div>
+
+	
+</div>
+	<div data-role="footer">
+		<h4>GDS 2</h4>
+	</div>
+
+
+</div>
+
+
+	<!--------------------------------------------------------------------- Schleifen (do while) --------------------------------------------------------------------->
+
+		<div data-role="page" id="page100" data-add-back-btn="true">
+	<div data-role="header">
+		<h1>Verzweigung</h1>
+	</div>
+	<div data-role="content">	
+	
+		<ul data-role="listview">
+			<li><a href="#page101">Zahlenreihe</a></li>
+            <li><a href="#page102">Zahlensumme</a></li>
+            <li><a href="#page103">Zinsenzins</a></li>
+          
+
+        
+		</ul>
+		
+	</div>
+	<div data-role="footer">
+		<h4>GDS 2</h4>
+	</div>
+
+</div>
+
+
+
+	<!--------------------------------------------------------------------- Zahlenreihe --------------------------------------------------------------------->
+
+<div data-role="page" id="page101" data-add-back-btn="true">
+	<div data-role="header">
+
+		<h1>Zahlenreihe</h1>
+	</div>
+	
+	<div data-role="content">
+	<!------------------- Eingabe a -------------------------->
+	<label for="textinput">Ende Zahlenreihe:</label>
+	<input type="text" id="eingabe_zahlenreihe" />
+
+
+	<!-------------------  Los -------------------------->
+	
+		<button onclick="zahlenreihe()">Los</button>
+
+
+	<!------------------- Ausgabe -------------------------->
+	<p>Ausgabe HTML:</p>
+	<div id="ausgabe_zahlenreihe"> </div>
+
+
+	<!------------------- Zurücksetzen -------------------------->	
+		<button onclick="loeschen2()">Zurücksetzen!</button>
+	
+	</div>
+
+
+
+	
+</div>
+	<div data-role="footer">
+		<h4>GDS 2</h4>
+	</div>
+
+
+
+
+
+
+<!--------------------------------------------------------------------- Zahlensumme --------------------------------------------------------------------->
+
+<div data-role="page" id="page102" data-add-back-btn="true">
+	<div data-role="header">
+
+		<h1>Zahlensumme</h1>
+	</div>
+	
+	<div data-role="content">
+	<!------------------- Eingabe a -------------------------->
+	<label for="textinput">Ende Zahlenreihe:</label>
+	<input type="text" id="eingabe_zahlensumme" />
+
+
+	<!-------------------  Los -------------------------->
+	
+		<button onclick="zahlensumme()">Los</button>
+
+
+	<!------------------- Ausgabe -------------------------->
+	<p>Ausgabe HTML:</p>
+	<div id="ausgabe_zahlensumme"> </div>
+
+
+	<!------------------- Zurücksetzen -------------------------->	
+		<button onclick="loeschen3()">Zurücksetzen!</button>
+	
+	</div>
+
+
+</div>
+
+	
+</div>
+	<div data-role="footer">
+		<h4>GDS 2</h4>
+	</div>
+
+
+
+<!--------------------------------------------------------------------- Zinsenzins --------------------------------------------------------------------->
+
+<div data-role="page" id="page103" data-add-back-btn="true">
+	<div data-role="header">
+
+		<h1>Zinsenzins</h1>
+	</div>
+	
+	<div data-role="content">
+	<!------------------- Eingabe a -------------------------->
+	<label for="textinput">Anfangskapital in Euro:</label>
+	<input type="text" id="anfangskaptial" />
+
+
+		<!------------------- Eingabe a -------------------------->
+	<label for="textinput">Zins in Prozent:</label>
+	<input type="text" id="zins" />
+
+
+	<!------------------- Eingabe a -------------------------->
+	<label for="textinput">Sparziel in Euro:</label>
+	<input type="text" id="sparziel" />
+
+
+
+	<!-------------------  Los -------------------------->
+	
+		<button onclick="allesrechner()">Los</button>
+
+
+
+	<!------------------- Ausgabe -------------------------->
+	<label for="text">Benötigte Jahre bis Sparziel:</label>
+	<input type="text" id="ausgabe_jahre" readonly/>
+
+
+	<!------------------- Ausgabe -------------------------->
+
+	<p>Berechnung:</p>
+	<div id="ausgabe_allesrechner" class="box"> </div>
+
+
+
+
+	<!------------------- Zurücksetzen -------------------------->	
+		<button onclick="loeschen4()">Zurücksetzen!</button>
+	
+	</div>
+
+
+</div>
+
+	
+</div>
+	<div data-role="footer">
+		<h4>GDS 2</h4>
+	</div>
+
+
+
+
+
+
+
+
+
+</div>
+
+</body>
+</html>
